@@ -1,0 +1,6 @@
+import IOredis from 'ioredis'
+
+export const connection = new IOredis({
+  host: '0.0.0.0',
+  port: 6379
+});
